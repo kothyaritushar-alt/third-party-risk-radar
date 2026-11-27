@@ -1,0 +1,97 @@
+vendor_id,document,status
+V01,ISO 27001 Certificate,Valid
+V01,SOC 2 Type II Report,Valid
+V01,PCI DSS AOC,Valid
+V01,Penetration Test Summary,Valid
+V01,BCP/DR Test Report,Valid
+V01,Sub-processor List,Valid
+V01,Signed DPA,Valid
+V01,Cyber Insurance Certificate,Valid
+V02,ISO 27001 Certificate,N/A
+V02,SOC 2 Type II Report,Expired
+V02,PCI DSS AOC,Expired
+V02,Penetration Test Summary,Not Provided
+V02,BCP/DR Test Report,Not Provided
+V02,Sub-processor List,Not Provided
+V02,Signed DPA,Not Provided
+V02,Cyber Insurance Certificate,Valid
+V03,ISO 27001 Certificate,Valid
+V03,SOC 2 Type II Report,N/A
+V03,PCI DSS AOC,N/A
+V03,Penetration Test Summary,Valid
+V03,BCP/DR Test Report,Not Provided
+V03,Sub-processor List,Valid
+V03,Signed DPA,Valid
+V03,Cyber Insurance Certificate,Valid
+V04,ISO 27001 Certificate,N/A
+V04,SOC 2 Type II Report,Valid
+V04,PCI DSS AOC,N/A
+V04,Penetration Test Summary,Valid
+V04,BCP/DR Test Report,Not Provided
+V04,Sub-processor List,Valid
+V04,Signed DPA,Valid
+V04,Cyber Insurance Certificate,Valid
+V05,ISO 27001 Certificate,Valid
+V05,SOC 2 Type II Report,N/A
+V05,PCI DSS AOC,N/A
+V05,Penetration Test Summary,Not Provided
+V05,BCP/DR Test Report,Not Provided
+V05,Sub-processor List,Not Provided
+V05,Signed DPA,Valid
+V05,Cyber Insurance Certificate,Not Provided
+V06,ISO 27001 Certificate,Valid
+V06,SOC 2 Type II Report,Valid
+V06,PCI DSS AOC,N/A
+V06,Penetration Test Summary,Valid
+V06,BCP/DR Test Report,Not Provided
+V06,Sub-processor List,Valid
+V06,Signed DPA,Valid
+V06,Cyber Insurance Certificate,Valid
+V07,ISO 27001 Certificate,Valid
+V07,SOC 2 Type II Report,Valid
+V07,PCI DSS AOC,N/A
+V07,Penetration Test Summary,Valid
+V07,BCP/DR Test Report,Valid
+V07,Sub-processor List,Valid
+V07,Signed DPA,Valid
+V07,Cyber Insurance Certificate,Valid
+V08,ISO 27001 Certificate,Valid
+V08,SOC 2 Type II Report,Valid
+V08,PCI DSS AOC,N/A
+V08,Penetration Test Summary,Valid
+V08,BCP/DR Test Report,Valid
+V08,Sub-processor List,Valid
+V08,Signed DPA,Valid
+V08,Cyber Insurance Certificate,Valid
+V09,ISO 27001 Certificate,N/A
+V09,SOC 2 Type II Report,Valid
+V09,PCI DSS AOC,N/A
+V09,Penetration Test Summary,Not Provided
+V09,BCP/DR Test Report,Not Provided
+V09,Sub-processor List,Not Provided
+V09,Signed DPA,Valid
+V09,Cyber Insurance Certificate,Not Provided
+V10,ISO 27001 Certificate,Not Provided
+V10,SOC 2 Type II Report,Not Provided
+V10,PCI DSS AOC,N/A
+V10,Penetration Test Summary,Not Provided
+V10,BCP/DR Test Report,Not Provided
+V10,Sub-processor List,Expired
+V10,Signed DPA,Not Provided
+V10,Cyber Insurance Certificate,Not Provided
+V11,ISO 27001 Certificate,Valid
+V11,SOC 2 Type II Report,N/A
+V11,PCI DSS AOC,N/A
+V11,Penetration Test Summary,Not Provided
+V11,BCP/DR Test Report,Not Provided
+V11,Sub-processor List,Valid
+V11,Signed DPA,Valid
+V11,Cyber Insurance Certificate,Valid
+V12,ISO 27001 Certificate,N/A
+V12,SOC 2 Type II Report,N/A
+V12,PCI DSS AOC,N/A
+V12,Penetration Test Summary,N/A
+V12,BCP/DR Test Report,N/A
+V12,Sub-processor List,N/A
+V12,Signed DPA,Not Provided
+V12,Cyber Insurance Certificate,N/A

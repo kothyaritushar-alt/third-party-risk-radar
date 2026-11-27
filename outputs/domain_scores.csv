@@ -1,0 +1,13 @@
+vendor_id,A. Governance & Assurance,B. Identity & Access Management,C. Data Protection & Encryption,D. Vulnerability & Patch Management,E. Logging & Monitoring,F. Incident Response & Breach Notification,G. Business Continuity & DR,H. Sub-processor / Fourth-Party Risk,I. Privacy & Data Governance,vendor_name
+V01,100.0,100.0,100.0,100.0,100.0,100.0,100.0,87.0,80.0,NimbusCore Cloud
+V02,52.0,80.0,80.0,55.0,60.0,47.0,40.0,20.0,50.0,PayStream Gateway
+V03,100.0,90.0,90.0,100.0,70.0,80.0,87.0,80.0,70.0,VeriKYC Solutions
+V04,100.0,80.0,90.0,80.0,60.0,87.0,80.0,73.0,80.0,Relaytix CRM
+V05,90.0,75.0,90.0,55.0,50.0,73.0,40.0,53.0,60.0,PeopleLedger HR
+V06,100.0,90.0,90.0,100.0,100.0,100.0,87.0,67.0,80.0,SentinelEdge MDR
+V07,100.0,100.0,100.0,100.0,100.0,100.0,100.0,87.0,80.0,CodeHarbor DevOps
+V08,100.0,100.0,100.0,100.0,100.0,100.0,100.0,87.0,100.0,MailNest Workspace
+V09,90.0,70.0,80.0,70.0,50.0,67.0,53.0,53.0,50.0,TicketWave Support
+V10,40.0,25.0,55.0,55.0,0.0,40.0,40.0,33.0,40.0,Campaignly
+V11,90.0,90.0,90.0,90.0,80.0,87.0,87.0,87.0,80.0,LedgerLite Finance
+V12,60.0,60.0,80.0,,,0.0,,,60.0,OfficeNest Facilities

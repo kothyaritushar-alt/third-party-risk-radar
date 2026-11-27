@@ -1,0 +1,361 @@
+vendor_id,question_id,response,assessor_comment
+V01,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,A4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,B2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,C3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,D3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,E1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,F1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,G2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,H2,Yes - Self-Attested,States annual supplier reviews; no sample assessment provided.
+V01,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V01,I1,Yes - Self-Attested,Deletion per service terms; certificate of destruction not contractually committed.
+V01,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V02,A1,Partial,SOC 2 Type II period ended Aug-2025 (>12 months); no bridge letter provided.
+V02,A2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,A3,Yes - Self-Attested,Pen test claimed (Q1-2026); executive summary not shared.
+V02,A4,Partial,PCI DSS AOC dated Jul-2025 is past annual renewal; v4.0 AOC 'in progress'.
+V02,A5,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V02,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,B3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V02,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V02,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V02,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,C4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,D1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,D2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,D3,Partial,Code review in place; no SAST/DAST in pipeline.
+V02,D4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,E1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,E2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,F1,Partial,IR plan exists but never tested; no tabletop records.
+V02,F2,Partial,Contract says 'without undue delay' - no 24-hour SLA; misaligned with CERT-In/DPDP timelines.
+V02,F3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,G1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,G2,No,No DR test in last 12 months; single-region deployment on NimbusCore.
+V02,G3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,H1,No,Sub-processor list not provided despite two requests.
+V02,H2,No,No process to assess own sub-processors.
+V02,H3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V02,I2,Partial,"DPA drafted, unsigned; MSA has generic confidentiality clause only."
+V03,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,A4,N/A,Not applicable to service scope.
+V03,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V03,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V03,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,D3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,E1,Partial,Application logs retained 90 days only.
+V03,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,F1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,F2,Partial,Notification within 72 hours - exceeds NexoraPay's 24-hour requirement.
+V03,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,G2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V03,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,H2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V03,H3,Partial,Video KYC recordings processed by an overseas sub-processor (liveness check).
+V03,I1,Partial,KYC videos retained 8 years by default; no client-specific deletion workflow.
+V03,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,A4,N/A,Not applicable to service scope.
+V04,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,B4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,D1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,D3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,E1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,E2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,F1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,G2,Partial,"DR failover tested for database only, not full application."
+V04,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,H1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,H2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V04,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V04,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,A3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,A4,N/A,Not applicable to service scope.
+V05,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,B2,Partial,"Access reviews annual, not quarterly."
+V05,B3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,D1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,D2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,D3,Partial,No SAST/DAST; manual code review only.
+V05,D4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,E1,Partial,Logs retained 180 days.
+V05,E2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,F1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,F3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,G1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,G2,No,No DR test performed in 2025-26.
+V05,G3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,H1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,H2,No,Does not assess payroll bank-file processor.
+V05,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V05,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V05,I2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,A4,N/A,Not applicable to service scope.
+V06,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,D3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,E1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,F1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,G2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V06,H2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,H3,Partial,Tier-2 SOC analysts located outside India; telemetry replicated to overseas region.
+V06,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V06,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,A4,N/A,Not applicable to service scope.
+V07,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,B2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,C3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,D3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,E1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,F1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,G2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,H2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V07,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V07,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V07,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,A3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,A4,N/A,Not applicable to service scope.
+V08,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,B2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,C3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,D3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,E1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,F1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,G2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,H2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V08,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,I1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V08,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,A3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,A4,N/A,Not applicable to service scope.
+V09,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,B1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,B3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,C4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,D1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,D2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,D3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,E1,Partial,Logs retained 90 days.
+V09,E2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,F1,Partial,IR plan in draft.
+V09,F2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,G1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,G2,No,No DR test performed.
+V09,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,H1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V09,H2,No,No sub-processor assessments.
+V09,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V09,I1,Partial,Call recordings retained indefinitely unless manually purged.
+V09,I2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,A1,No,No ISO 27001 certification or SOC 2 report; relies on hosting provider's certificates.
+V10,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V10,A3,No,No independent penetration test performed.
+V10,A4,N/A,Not applicable to service scope.
+V10,A5,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,B1,Partial,MFA available but optional for vendor admin console and support staff.
+V10,B2,No,No periodic access reviews.
+V10,B3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,B4,No,SSO not supported on current plan.
+V10,C1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V10,C3,No,Keys managed by application team; no rotation.
+V10,C4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,D1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,D2,Partial,Quarterly scans only.
+V10,D3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,D4,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,E1,No,No centralised logging.
+V10,E2,No,No 24x7 monitoring; business-hours only.
+V10,F1,No,No documented IR plan.
+V10,F2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,F3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,G1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,G2,No,No DR test.
+V10,G3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,H1,Partial,"Sub-processor list on website, outdated (2024)."
+V10,H2,No,No sub-processor assessments.
+V10,H3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V10,I1,Partial,Deletion on request; no certificate of destruction.
+V10,I2,Partial,Standard online DPA; no consent-record handling terms for DPDP.
+V11,A1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,A2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,A3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,A4,N/A,Not applicable to service scope.
+V11,A5,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,B1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,B2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,B3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,B4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,C1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,C3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,C4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,D1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,D2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,D3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,D4,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,E1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,E2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,F1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,F2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,F3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,G1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,G2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,G3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,H1,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,H2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,H3,Yes - Evidence Verified,Evidence reviewed and accepted.
+V11,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V11,I2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V12,A1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,A2,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,A3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,A4,N/A,Not in Lite questionnaire scope (Low tier).
+V12,A5,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,B1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,B2,N/A,Not in Lite questionnaire scope (Low tier).
+V12,B3,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,B4,N/A,Not in Lite questionnaire scope (Low tier).
+V12,C1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,C2,Yes - Evidence Verified,Evidence reviewed and accepted.
+V12,C3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,C4,N/A,Not in Lite questionnaire scope (Low tier).
+V12,D1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,D2,N/A,Not in Lite questionnaire scope (Low tier).
+V12,D3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,D4,N/A,Not in Lite questionnaire scope (Low tier).
+V12,E1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,E2,N/A,Not in Lite questionnaire scope (Low tier).
+V12,F1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,F2,No,No breach notification clause in purchase order terms.
+V12,F3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,G1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,G2,N/A,Not in Lite questionnaire scope (Low tier).
+V12,G3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,H1,N/A,Not in Lite questionnaire scope (Low tier).
+V12,H2,N/A,Not in Lite questionnaire scope (Low tier).
+V12,H3,N/A,Not in Lite questionnaire scope (Low tier).
+V12,I1,Yes - Self-Attested,Vendor attestation only; evidence not provided.
+V12,I2,N/A,Not in Lite questionnaire scope (Low tier).

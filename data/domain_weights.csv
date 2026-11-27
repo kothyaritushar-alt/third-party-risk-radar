@@ -1,0 +1,10 @@
+domain,weight_pct
+A. Governance & Assurance,15
+B. Identity & Access Management,15
+C. Data Protection & Encryption,15
+D. Vulnerability & Patch Management,10
+E. Logging & Monitoring,5
+F. Incident Response & Breach Notification,15
+G. Business Continuity & DR,10
+H. Sub-processor / Fourth-Party Risk,10
+I. Privacy & Data Governance,5

@@ -1,0 +1,31 @@
+question_id,domain,question,iso27001_2022_annex_a,nist_csf_2_0,india_regulatory_reference,critical_control,lite_questionnaire,evidence_expected
+A1,A. Governance & Assurance,Does the vendor hold a current ISO/IEC 27001 certificate or a SOC 2 Type II report issued within the last 12 months covering the services provided?,"A.5.19, A.5.22",GV.SC-07,RBI IT Outsourcing MD (assurance),Y,N,"ISO 27001 certificate + SoA, or SOC 2 Type II report"
+A2,A. Governance & Assurance,Is there a documented information security policy approved by management and reviewed at least annually?,A.5.1,GV.PO-01,,N,Y,Information security policy (with approval & review dates)
+A3,A. Governance & Assurance,"Has an independent penetration test been performed in the last 12 months, with high/critical findings remediated?",A.8.8,ID.RA-01,,N,N,Pen test executive summary + remediation evidence
+A4,A. Governance & Assurance,"Where cardholder data is in scope, does the vendor hold a current PCI DSS v4.0 Attestation of Compliance (AOC)?",A.5.31,GV.OC-03,RBI Payment Aggregator guidelines,N,N,PCI DSS AOC (service provider)
+A5,A. Governance & Assurance,Are background checks and annual security awareness training completed for staff with access to client data?,"A.6.1, A.6.3",PR.AT-01,,N,Y,HR screening policy + training completion report
+B1,B. Identity & Access Management,"Is multi-factor authentication enforced for all remote, administrative and privileged access?",A.8.5,PR.AA-03,DPDP Rule 6 (access control),Y,Y,MFA policy + IdP configuration screenshot
+B2,B. Identity & Access Management,Are privileged and user access rights reviewed at least quarterly?,A.5.18,PR.AA-05,,N,N,Latest access review sign-off
+B3,B. Identity & Access Management,Is access revoked within 24 hours of staff termination (joiner-mover-leaver process)?,"A.5.18, A.6.5",PR.AA-01,,N,Y,JML procedure + sample of leaver tickets
+B4,B. Identity & Access Management,Does the service support SSO (SAML/OIDC) and role-based access for NexoraPay users?,"A.5.15, A.5.17",PR.AA-02,,N,N,Product documentation / tenant configuration
+C1,C. Data Protection & Encryption,Is NexoraPay data encrypted at rest using AES-256 or equivalent?,A.8.24,PR.DS-01,DPDP Rule 6 (encryption),Y,Y,Encryption standard + configuration evidence
+C2,C. Data Protection & Encryption,Is data encrypted in transit using TLS 1.2 or higher?,A.8.24,PR.DS-02,,N,Y,TLS scan result / configuration
+C3,C. Data Protection & Encryption,Are cryptographic keys managed through a KMS/HSM with documented rotation?,A.8.24,PR.DS-01,,N,N,Key management procedure
+C4,C. Data Protection & Encryption,Is NexoraPay data logically segregated from other tenants?,A.8.22,PR.IR-01,,N,N,Architecture document / SOC 2 control reference
+D1,D. Vulnerability & Patch Management,Are critical security patches applied within 15 days of release?,A.8.8,PR.PS-02,,N,N,Patch policy + patch compliance report
+D2,D. Vulnerability & Patch Management,Are vulnerability scans performed at least monthly on in-scope systems?,A.8.8,ID.RA-01,,N,N,Scan reports (last 3 months)
+D3,D. Vulnerability & Patch Management,"Is a secure SDLC followed (code review, SAST/DAST) for the application in scope?","A.8.25, A.8.28",PR.PS-06,,N,N,SDLC policy + sample scan output
+D4,D. Vulnerability & Patch Management,Is endpoint protection / EDR deployed on systems that process client data?,A.8.7,DE.CM-09,,N,N,EDR coverage report
+E1,E. Logging & Monitoring,Are security logs centralised and retained for at least 1 year?,A.8.15,PR.PS-04,DPDP Rule 6 (1-yr logs); CERT-In 180-day logs,N,N,Logging standard + SIEM retention setting
+E2,E. Logging & Monitoring,Is there 24x7 security monitoring with defined alert triage?,A.8.16,DE.CM-01,,N,N,SOC runbook / MDR contract
+F1,F. Incident Response & Breach Notification,Is there a documented incident response plan tested at least annually?,"A.5.24, A.5.26",RS.MA-01,CERT-In Directions 2022,N,N,IR plan + tabletop exercise report
+F2,F. Incident Response & Breach Notification,Is the vendor contractually bound to notify NexoraPay of security incidents/personal-data breaches within 24 hours?,"A.5.20, A.5.24",GV.SC-05,DPDP s.8(6) & Rule 7; CERT-In 6-hr reporting,Y,Y,Signed contract / DPA clause
+F3,F. Incident Response & Breach Notification,Are root-cause analysis and post-incident reports shared with affected clients?,A.5.27,RS.AN-03,,N,N,Sample RCA report / contract clause
+G1,G. Business Continuity & DR,Is there a documented BCP/DR plan with defined RTO/RPO that meets NexoraPay requirements?,"A.5.29, A.5.30",RC.RP-01,RBI IT Outsourcing MD (BCP),N,N,BCP/DR plan with RTO/RPO
+G2,G. Business Continuity & DR,"Has a DR test been performed in the last 12 months, with results documented?",A.5.30,ID.IM-02,,N,N,DR test report
+G3,G. Business Continuity & DR,"Are backups performed, encrypted and tested for restoration at least annually?",A.8.13,PR.DS-11,,N,N,Backup policy + restore test record
+H1,H. Sub-processor / Fourth-Party Risk,Does the vendor maintain a current sub-processor list and notify NexoraPay of changes?,A.5.21,GV.SC-04,DPDP s.8(2) (processor contracts),N,N,Sub-processor list + change notification clause
+H2,H. Sub-processor / Fourth-Party Risk,Does the vendor assess the security of its own critical sub-processors?,A.5.21,GV.SC-07,,N,N,Vendor's own TPRM procedure / assessment sample
+H3,H. Sub-processor / Fourth-Party Risk,Are data storage and processing locations disclosed (India / cross-border)?,"A.5.34, A.5.31",GV.OC-03,RBI payment data localisation; DPDP s.16,N,N,Data residency statement
+I1,I. Privacy & Data Governance,"Is NexoraPay data returned/deleted on contract termination, with certificate of destruction?",A.8.10,GV.SC-10,DPDP s.8(7) & Rule 8 (erasure),N,Y,Contract exit clause + deletion procedure
+I2,I. Privacy & Data Governance,Is a Data Processing Agreement in place restricting processing to NexoraPay's documented instructions?,A.5.34,GV.SC-05,DPDP s.8(1)-(2),N,N,Signed DPA
